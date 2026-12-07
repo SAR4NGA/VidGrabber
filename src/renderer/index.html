@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self'"
+    />
+    <title>PC Grabber</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <aside id="panel">
+      <div class="brand"><span class="dot"></span> PC Grabber</div>
+
+      <div class="nav">
+        <button id="back" title="Back">‹</button>
+        <button id="forward" title="Forward">›</button>
+        <button id="reload" title="Reload">⟳</button>
+        <input
+          id="address"
+          spellcheck="false"
+          placeholder="Enter a URL or paste a media link"
+        />
+        <button id="go" class="primary">Go</button>
+      </div>
+
+      <div class="tools">
+        <button id="grab-page">Grab page links</button>
+        <input id="search" spellcheck="false" placeholder="Filter results" />
+      </div>
+
+      <div class="tools batch-tools">
+        <button id="select-all">Select all</button>
+        <button id="download-selected" class="primary">Download selected</button>
+      </div>
+
+      <div id="status" data-kind="info">
+        Browse to a page; media links appear automatically.
+      </div>
+
+      <ul id="results"></ul>
+    </aside>
+
+    <main id="browser"></main>
+
+    <script src="app.js"></script>
+  </body>
+</html>

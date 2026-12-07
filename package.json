@@ -1,0 +1,23 @@
+{
+  "name": "pc-grabber",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "main": "src/main/index.js",
+  "description": "Clean-room desktop video grabber (MP4 + HLS first).",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "electron .",
+    "smoke": "electron . --smoke",
+    "probe": "node src/cli.js",
+    "download": "node src/download-cli.js",
+    "hls": "node src/hls-cli.js",
+    "hls-download": "node src/hls-download-cli.js",
+    "test": "node --test"
+  },
+  "devDependencies": {
+    "electron": "^45.6.1"
+  }
+}
